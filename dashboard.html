@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="dashboard-header">
+        <nav>
+            <h1 class="logo">FitTrack</h1>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="#workouts">Workouts</a></li>
+                <li><a href="#stats">Stats</a></li>
+                <li><a href="index.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="dashboard-container">
+        <h2>Welcome, User!</h2>
+        <section class="dashboard-section">
+            <div class="dashboard-card">
+                <h3>Today's Activity</h3>
+                <img src="https://image.pollinations.ai/prompt/A%20minimalist%20graph%20showing%20a%20downward%20trend%20for%20weight%20loss%20over%20time,%20with%20a%20clear%20indication%20of%20%225kg%20LOST!%22%20and%20an%20upward%20arrow%20symbolizing%20progress.%20Clean,%20modern%20design." alt="Activity Graph">
+                <p>You've completed 50% of your daily goal. Keep it up!</p>
+            </div>
+            <div class="dashboard-card">
+                <h3>Recent Workouts</h3>
+                <div class="workout-list">
+                    <p><strong>Running:</strong> 3.5 miles (25 mins)</p>
+                    <p><strong>Weightlifting:</strong> 4 sets of 10 reps (bench press)</p>
+                    <p><strong>Cycling:</strong> 10 miles (45 mins)</p>
+                </div>
+            </div>
+        </section>
+        <section id="workouts" class="dashboard-section">
+            <h3>Featured Workouts</h3>
+            <div class="workout-gallery">
+                <div class="workout-item">
+                    <img src="https://image.pollinations.ai/prompt/A%20minimalist%20icon%20representing%20running%20or%20cardio,%20in%20a%20clean%20style." alt="Running session">
+                    <h4>Running for Cardio</h4>
+                </div>
+                <div class="workout-item">
+                    <img src="https://image.pollinations.ai/prompt/A%20minimalist%20icon%20representing%20weightlifting%20or%20strength%20training,%20in%20a%20clean%20style." alt="Weightlifting session">
+                    <h4>Strength Training</h4>
+                </div>
+                <div class="workout-item">
+                    <img src="https://image.pollinations.ai/prompt/A%20minimalist%20icon%20representing%20yoga%20or%20flexibility,%20in%20a%20clean%20style." alt="Yoga session">
+                    <h4>Yoga for Flexibility</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 FitTrack. All rights reserved.</p>
+    </footer>
+</body>
+</html>

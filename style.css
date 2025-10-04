@@ -1,0 +1,225 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-section {
+    background-image: url('https://image.pollinations.ai/prompt/A%20person%20exercising%20with%20dumbbells%20in%20a%20gym%20setting%20at%20sunset,%20with%20a%20modern%20cityscape%20in%20the%20background.%20The%20mood%20is%20motivating%20and%20energetic.%20Text:%20%22Your%20Journey%20to%20a%20Healthier%20You%20Starts%20Here%22%20and%20%22FitTrack%22');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    color: white;
+    text-align: center;
+    min-height: 400px; /* Ensure enough height for the background image to be visible */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* For text positioning if needed */
+}
+
+/* चूंकि हीरो इमेज में ही टेक्स्ट है, हम hero-content को खाली छोड़ देंगे या हटा देंगे */
+.hero-content {
+    /* display: none; */ /* यदि आप टेक्स्ट को पूरी तरह से हटाना चाहते हैं */
+    /* या बस इसके स्टाइल को हटा दें */
+    margin-top: 0;
+    padding: 0;
+}
+
+.hero-content h2, .hero-content p {
+    font-size: 2.5em; /* फ़ॉन्ट साइज़ को बढ़ा सकते हैं अगर इमेज में टेक्स्ट नहीं है */
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* टेक्स्ट को स्पष्ट बनाने के लिए */
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #218838;
+}
+
+/* Features Section */
+.features-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    text-align: center;
+}
+
+.feature-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Login Page */
+.login-header {
+    padding: 20px;
+    background-color: #007bff;
+    color: white;
+}
+
+.login-container {
+    background-image: url('https://image.pollinations.ai/prompt/A%20calm%20and%20mindful%20person%20meditating%20or%20doing%20yoga%20in%20a%20serene%20room%20with%20large%20windows%20overlooking%20a%20cityscape%20at%20sunrise/sunset.%20Soft%20lighting,%20peaceful%20ambiance.');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 120px); /* Adjust based on header/footer height */
+}
+
+.login-form {
+    background: rgba(255, 255, 255, 0.9); /* सफेद बैकग्राउंड को 90% अपारदर्शी बनाएं */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Dashboard Page */
+.dashboard-header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+}
+
+.dashboard-header nav ul {
+    justify-content: flex-end;
+}
+
+.dashboard-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.dashboard-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.dashboard-card {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.dashboard-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin: 15px 0;
+}
+
+.workout-gallery {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.workout-item {
+    text-align: center;
+    width: 200px;
+}
+
+.workout-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
